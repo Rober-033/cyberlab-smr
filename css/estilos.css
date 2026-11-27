@@ -1,0 +1,441 @@
+/* ================= TIPOGRAFIA PROPIA ================= */
+* {
+  font-family: "Trebuchet MS", "Gill Sans", sans-serif;
+}
+
+/* ================= ESTILO GENERAL Y ENLACES ================= */
+body {
+  margin: 0;
+  color: gainsboro;
+  background-color: black;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:link {
+  color: deepskyblue;
+}
+
+a:visited {
+  color: plum;
+}
+
+a:hover {
+  color: springgreen;
+}
+
+a:active {
+  color: yellow;
+}
+
+::selection {
+  color: black;
+  background-color: springgreen;
+}
+
+/* ================= FONDOS DISTINTOS POR PAGINA ================= */
+.fondo-portada {
+  background-color: black;
+  background-image: url("../src/portada.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.fondo-indice {
+  background-color: midnightblue;
+}
+
+.fondo-html {
+  background-color: darkslateblue;
+}
+
+.fondo-css {
+  background-color: black;
+}
+
+/* ================= ENCABEZADO Y MENU REPETIDOS ================= */
+.encabezado {
+  width: 86%;
+  min-width: 260px;
+  max-width: 980px;
+  margin: 22px auto;
+  padding: 18px;
+  background-color: black;
+  border-width: 2px;
+  border-style: solid;
+  border-color: deepskyblue;
+  border-radius: 14px;
+  box-shadow: 0px 0px 18px 2px deepskyblue;
+  text-align: center;
+}
+
+.logo-web {
+  color: springgreen;
+  font-size: 32px;
+}
+
+.encabezado hr {
+  border-color: deepskyblue;
+}
+
+.menu-nav {
+  margin: 14px 0 4px 0;
+  text-align: center;
+}
+
+.menu-nav a {
+  margin: 4px 6px;
+  padding: 9px 16px;
+  font-weight: bold;
+  color: white;
+  background-color: midnightblue;
+  border-width: 2px;
+  border-style: solid;
+  border-color: deepskyblue;
+  border-radius: 10px;
+  box-shadow: 0px 3px 0px 0px deepskyblue;
+  cursor: pointer;
+}
+
+.menu-nav a:link,
+.menu-nav a:visited {
+  color: white;
+}
+
+.menu-nav a:hover {
+  color: black;
+  background-color: springgreen;
+  border-color: springgreen;
+  box-shadow: 0px 0px 12px 1px springgreen;
+  cursor: pointer;
+}
+
+.menu-nav a:active {
+  color: white;
+  background-color: royalblue;
+  border-color: white;
+}
+
+/* ================= CONTENEDOR PRINCIPAL ================= */
+.contenido {
+  width: 86%;
+  min-width: 260px;
+  max-width: 980px;
+  margin: 20px auto;
+}
+
+.titulo-pagina {
+  padding: 10px 16px;
+  color: springgreen;
+  background-color: black;
+  border-width: 2px;
+  border-style: solid;
+  border-color: springgreen;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px 0px black;
+  text-align: center;
+}
+
+/* ================= SECCIONES Y CAJAS ================= */
+.seccion-bloque {
+  margin: 24px auto;
+  padding: 20px;
+  color: white;
+  background-color: darkslategray;
+  border-width: 2px;
+  border-style: solid;
+  border-color: deepskyblue;
+  border-radius: 14px;
+  box-shadow: 0px 8px 20px 0px black;
+}
+
+.seccion-bloque h3 {
+  color: lightskyblue;
+  text-decoration: underline;
+}
+
+.par-ejemplo {
+  margin: 14px 0;
+  padding: 12px;
+  background-color: midnightblue;
+  border-width: 1px;
+  border-style: solid;
+  border-color: steelblue;
+  border-radius: 10px;
+}
+
+.caja-codigo {
+  margin: 8px 0;
+  padding: 12px;
+  color: limegreen;
+  background-color: black;
+  border-width: 2px;
+  border-style: solid;
+  border-color: limegreen;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+.caja-resultado {
+  margin: 8px 0;
+  padding: 14px;
+  color: white;
+  background-color: navy;
+  border-width: 2px;
+  border-style: dashed;
+  border-color: skyblue;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.texto-izq {
+  text-align: left;
+}
+
+.bloque-imagen {
+  text-align: center;
+}
+
+.img-portada {
+  width: 90%;
+  min-width: 220px;
+  max-width: 540px;
+  height: auto;
+  margin: 10px 0;
+  border-width: 2px;
+  border-style: solid;
+  border-color: springgreen;
+  border-radius: 10px;
+  box-shadow: 0px 0px 14px 1px deepskyblue;
+}
+
+.img-ejemplo {
+  width: 90%;
+  min-width: 220px;
+  max-width: 800px;
+  height: auto;
+  margin: 10px 0;
+  border-width: 2px;
+  border-style: solid;
+  border-color: deepskyblue;
+  border-radius: 8px;
+}
+
+/* ================= ESTILOS DE MUESTRA CSS ================= */
+.caja-muestra {
+  width: 80%;
+  min-width: 200px;
+  max-width: 550px;
+  min-height: 60px;
+  max-height: 220px;
+  margin: 10px auto;
+  padding: 12px;
+  color: white;
+  background-color: black;
+  border-width: 2px;
+  border-style: dashed;
+  border-color: springgreen;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px 0px black;
+}
+
+.span-muestra {
+  padding: 3px 8px;
+  color: black;
+  background-color: springgreen;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.texto-muestra {
+  font-size: 16px;
+  font-style: italic;
+  font-weight: bold;
+  text-decoration: underline;
+  text-align: left;
+}
+
+.fondo-cover-demo {
+  width: 90%;
+  min-width: 200px;
+  max-width: 500px;
+  height: 120px;
+  margin: 8px auto;
+  padding: 10px;
+  color: white;
+  font-weight: bold;
+  background-color: black;
+  background-image: url("https://picsum.photos/500/120");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: scroll;
+  border-width: 2px;
+  border-style: solid;
+  border-color: springgreen;
+  border-radius: 8px;
+}
+
+.fondo-contain-demo {
+  width: 90%;
+  min-width: 200px;
+  max-width: 500px;
+  height: 120px;
+  margin: 8px auto;
+  padding: 10px;
+  color: white;
+  font-weight: bold;
+  background-color: navy;
+  background-image: url("https://picsum.photos/500/120");
+  background-repeat: repeat-x;
+  background-size: contain;
+  background-position: top;
+  background-attachment: scroll;
+  border-width: 2px;
+  border-style: dashed;
+  border-color: deepskyblue;
+  border-radius: 8px;
+}
+
+.bloque-padre .hijo-selector,
+.agrupado-span {
+  color: white;
+  background-color: darkslateblue;
+  padding: 6px 10px;
+  margin: 4px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: springgreen;
+  border-radius: 6px;
+}
+
+.scroll-box {
+  width: 85%;
+  min-width: 200px;
+  max-width: 550px;
+  height: 90px;
+  min-height: 70px;
+  max-height: 120px;
+  margin: 10px auto;
+  padding: 10px;
+  color: gainsboro;
+  background-color: black;
+  border-width: 2px;
+  border-style: solid;
+  border-color: deepskyblue;
+  border-radius: 8px;
+  cursor: pointer;
+  overflow: auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+/* ================= LISTAS Y TABLAS ================= */
+.lista-indice {
+  list-style-type: decimal;
+  list-style-position: inside;
+}
+
+.lista-indice li {
+  margin: 6px 0;
+}
+
+.lista-ol-basica {
+  list-style-type: upper-roman;
+  list-style-position: inside;
+}
+
+.lista-ul-emoji {
+  list-style-type: "⚡ ";
+  list-style-position: outside;
+}
+
+.lista-img-demo {
+  list-style-image: url("https://picsum.photos/16/16");
+  list-style-position: inside;
+}
+
+.tabla-ejemplo {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: navy;
+  color: gainsboro;
+}
+
+.tabla-ejemplo caption {
+  font-weight: bold;
+  color: springgreen;
+  margin-bottom: 8px;
+  text-align: left;
+}
+
+.col-izq {
+  background-color: midnightblue;
+}
+
+.col-der {
+  background-color: navy;
+}
+
+.tabla-ejemplo th,
+.tabla-ejemplo td {
+  border-width: 1px;
+  border-style: solid;
+  border-color: deepskyblue;
+  padding: 8px 10px;
+}
+
+.tabla-ejemplo th {
+  background-color: black;
+  color: springgreen;
+}
+
+.tabla-ejemplo tbody tr:nth-child(odd) {
+  background-color: navy;
+}
+
+.tabla-ejemplo tbody tr:nth-child(even) {
+  background-color: midnightblue;
+}
+
+.tabla-ejemplo tfoot td {
+  font-weight: bold;
+  color: springgreen;
+  background-color: black;
+}
+
+/* ================= PIE DE PAGINA REPETIDO ================= */
+.pie-pagina {
+  width: 86%;
+  min-width: 260px;
+  max-width: 980px;
+  margin: 18px auto;
+  padding: 10px 16px;
+  font-size: 13px;
+  color: gainsboro;
+  background-color: black;
+  border-width: 2px;
+  border-style: solid;
+  border-color: deepskyblue;
+  border-radius: 14px;
+  box-shadow: 0px 0px 14px 1px deepskyblue;
+  text-align: right;
+}
+
+.pie-pagina hr {
+  border-color: deepskyblue;
+}
+
+.pie-pagina p {
+  margin: 3px 0;
+}
+
+.icono-cc {
+  width: 16px;
+  height: 16px;
+  margin: 0 2px;
+}

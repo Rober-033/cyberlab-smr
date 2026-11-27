@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<!-- Configuracion inicial -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberLab SMR — Fundamentos de HTML</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/media.css">
+</head>
+<!-- Cuerpo con fondo de fundamentos HTML -->
+<body class="fondo-html">
+
+  <!-- Encabezado principal y menu -->
+  <header id="top" class="encabezado">
+    <h1 class="logo-web">CyberLab SMR</h1>
+    <hr>
+    <nav class="menu-nav">
+      <a href="index.html">Portada</a>
+      <a href="indice.html">Indice</a>
+      <a href="teoria.html">Fundamentos HTML</a>
+      <a href="css.html">Introduccion a CSS</a>
+    </nav>
+  </header>
+
+  <!-- Contenido principal con etiquetas, listas, imagenes y tablas -->
+  <main class="contenido">
+    <h2 class="titulo-pagina">Fundamentos de HTML</h2>
+
+    <!-- 1. Etiqueta p -->
+    <section id="sec-p" class="seccion-bloque">
+      <h3>1. Etiqueta p</h3>
+      <p>Sirve para escribir bloques de parrafo en la pagina.</p>
+      <div class="par-ejemplo">
+        <div class="caja-codigo">
+          <pre><code>&lt;p&gt;Esto es un parrafo en HTML.&lt;/p&gt;</code></pre>
+        </div>
+        <div class="caja-resultado">
+          <p class="texto-izq">Esto es un parrafo en HTML.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Etiqueta a y atributo href -->
+    <section id="sec-a" class="seccion-bloque">
+      <h3>2. Etiqueta a y atributo href</h3>
+      <p>Crea enlaces hacia otras paginas o destinos mediante el atributo href.</p>
+      <div class="par-ejemplo">
+        <div class="caja-codigo">
+          <pre><code>&lt;a href="index.html"&gt;Ir a Portada&lt;/a&gt;</code></pre>
+        </div>
+        <div class="caja-resultado">
+          <p class="texto-izq"><a href="index.html">Ir a Portada</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Etiquetas de encabezados -->
+    <section id="sec-h" class="seccion-bloque">
+      <h3>3. Etiquetas de encabezados</h3>
+      <p>Definen titulos de h1 a h6 segun su importancia.</p>
+      <div class="par-ejemplo">
+        <div class="caja-codigo">
+          <pre><code>&lt;h1&gt;Encabezado 1&lt;/h1&gt;
+&lt;h2&gt;Encabezado 2&lt;/h2&gt;
+&lt;h3&gt;Encabezado 3&lt;/h3&gt;
+&lt;h4&gt;Encabezado 4&lt;/h4&gt;
+&lt;h5&gt;Encabezado 5&lt;/h5&gt;
+&lt;h6&gt;Encabezado 6&lt;/h6&gt;</code></pre>
+        </div>
+        <div class="caja-resultado texto-izq">
+          <h1>Encabezado 1</h1>
+          <h2>Encabezado 2</h2>
+          <h3>Encabezado 3</h3>
+          <h4>Encabezado 4</h4>
+          <h5>Encabezado 5</h5>
+          <h6>Encabezado 6</h6>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Etiqueta hr -->
+    <section id="sec-hr" class="seccion-bloque">
+      <h3>4. Etiqueta hr</h3>
+      <p>Dibuja una linea horizontal para separar secciones o bloques.</p>
+      <div class="par-ejemplo">
+        <div class="caja-codigo">
+          <pre><code>&lt;p&gt;Superior&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Inferior&lt;/p&gt;</code></pre>
+        </div>
+        <div class="caja-resultado texto-izq">
+          <p>Superior</p>
+          <hr>
+          <p>Inferior</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Etiqueta br -->
+    <section id="sec-br" class="seccion-bloque">
+      <h3>5. Etiqueta br</h3>
+      <p>Genera un salto de linea explicito dentro del texto.</p>
+      <div class="par-ejemplo">
+        <div class="caja-codigo">
+          <pre><code>&lt;p&gt;
+  Linea uno&lt;br&gt;
+  Linea dos
+&lt;/p&gt;</code></pre>
+        </div>
+        <div class="caja-resultado texto-izq">
+          <p>Linea uno<br>Linea dos</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Espacio explicito (&nbsp) -->
+    <section id="sec-nbsp" class="seccion-bloque">
+      <h3>6. Espacio explicito (&amp;nbsp)</h3>
+      <p>Añade espacios en blanco explicitos que el navegador conserva.</p>
+      <div class="par-ejemplo">
+        <div class="caja-codigo">
+          <pre><code>&lt;p&gt;
+  A&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;B
+&lt;/p&gt;</code></pre>
+        </div>
+        <div class="caja-resultado texto-izq">
+          <p>A&nbsp;&nbsp;&nbsp;&nbsp;B</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Comentarios en HTML -->
+    <section id="sec-comentario" class="seccion-bloque">
+      <h3>7. Comentarios en HTML</h3>
+      <p>Notas internas en el codigo que no aparecen en la vista de la pagina.</p>
+      <div class="par-ejemplo">
+        <div class="caja-codigo">
+          <pre><code>&lt;!-- Comentario en HTML --&gt;
+&lt;p&gt;Texto visible&lt;/p&gt;</code></pre>
+        </div>
+        <div class="caja-resultado texto-izq">
+          <!-- Comentario en HTML -->
+          <p>Texto visible</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Modificadores de texto -->
+    <section id="sec-modificadores" class="seccion-bloque">
+      <h3>8. Modificadores de texto</h3>
+      <p>Aplican negritas (strong y b), cursivas (em e i), subrayado (u), tachado (s) y marcador (mark).</p>
+      <div class="par-ejemplo">
+        <div class="caja-codigo">
+          <pre><code>&lt;strong&gt;strong&lt;/strong&gt;
+&lt;b&gt;b&lt;/b&gt;
+&lt;em&gt;em&lt;/em&gt;
+&lt;i&gt;i&lt;/i&gt;
+&lt;u&gt;u&lt;/u&gt;
+&lt;s&gt;s&lt;/s&gt;
+&lt;mark&gt;mark&lt;/mark&gt;</code></pre>
+        </div>
+        <div class="caja-resultado texto-izq">
+          <p>
+            <strong>strong</strong> · <b>b</b> ·
+            <em>em</em> · <i>i</i> ·
+            <u>u</u> · <s>s</s> · <mark>mark</mark>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Etiquetas pre y code -->
+    <section id="sec-pre-code" class="seccion-bloque">
+      <h3>9. Etiquetas pre y code</h3>
+      <p>Muestran bloques de codigo conservando espacios y saltos de linea.</p>
+      <div class="par-ejemplo">
+        <div class="caja-codigo">
+          <pre><code>&lt;pre&gt;
+  &lt;code&gt;
+    fila 1
+      fila 2
+  &lt;/code&gt;
+&lt;/pre&gt;</code></pre>
+        </div>
+        <div class="caja-resultado texto-izq">
+          <pre><code>fila 1
+  fila 2</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Listas (ol, ul, li y estilos) -->
+    <section id="sec-listas" class="seccion-bloque">
+      <h3>10. Listas (ol, ul y li)</h3>
+      <p>Listas ordenadas y desordenadas con valores basicos, emojis, imagen de lista y posicion dentro o fuera.</p>
+      <div class="par-ejemplo">
+        <div class="caja-codigo">
+          <pre><code>&lt;ol&gt;
+  &lt;li&gt;Elemento ordenado&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+  &lt;li&gt;Elemento desordenado&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+        </div>
+        <div class="caja-resultado texto-izq">
+          <ol class="lista-ol-basica">
+            <li>Elemento ordenado 1</li>
+            <li>Elemento ordenado 2</li>
+          </ol>
+          <ul class="lista-ul-emoji">
+            <li>Elemento con emoji</li>
+            <li>Segundo elemento con emoji</li>
+          </ul>
+          <ul class="lista-img-demo">
+            <li>Elemento con list-style-image</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Imagenes (img, picture y source) -->
+    <section id="sec-imagenes" class="seccion-bloque">
+      <h3>11. Imagenes (img, picture y source)</h3>
+      <p>Insercion de imagenes con img y adaptacion segun el tamaño de ventana con picture y source.</p>
+      <div class="par-ejemplo">
+        <div class="caja-codigo">
+          <pre><code>&lt;img src="https://picsum.photos/300/160" alt="Ejemplo" title="Ejemplo" width="300" height="160"&gt;
+&lt;picture&gt;
+  &lt;source media="(min-width: 769px)" srcset="https://picsum.photos/800/260"&gt;
+  &lt;source media="(min-width: 481px)" srcset="https://picsum.photos/500/200"&gt;
+  &lt;img src="https://picsum.photos/300/160" alt="Adaptable" title="Adaptable" width="300" height="160"&gt;
+&lt;/picture&gt;</code></pre>
+        </div>
+        <div class="caja-resultado">
+          <img class="img-ejemplo" src="https://picsum.photos/300/160" alt="Ejemplo de imagen con img" title="Ejemplo de imagen" width="300" height="160">
+          <picture>
+            <source media="(min-width: 769px)" srcset="https://picsum.photos/800/260">
+            <source media="(min-width: 481px)" srcset="https://picsum.photos/500/200">
+            <img class="img-ejemplo" src="https://picsum.photos/300/160" alt="Imagen adaptable segun ventana" title="Imagen adaptable" width="300" height="160">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Tablas completas -->
+    <section id="sec-tablas" class="seccion-bloque">
+      <h3>12. Tablas</h3>
+      <p>Estructura con table, tr, td, th, caption, thead, tbody, tfoot, colgroup, col, colspan, rowspan y filas alternas.</p>
+      <div class="par-ejemplo">
+        <div class="caja-codigo">
+          <pre><code>&lt;table&gt;
+  &lt;caption&gt;Titulo&lt;/caption&gt;
+  &lt;colgroup&gt;
+    &lt;col&gt;
+    &lt;col&gt;
+  &lt;/colgroup&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Col 1&lt;/th&gt;
+      &lt;th&gt;Col 2&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td rowspan="2"&gt;A&lt;/td&gt;
+      &lt;td&gt;B&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="2"&gt;C&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+  &lt;tfoot&gt;
+    &lt;tr&gt;
+      &lt;td colspan="2"&gt;Pie&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tfoot&gt;
+&lt;/table&gt;</code></pre>
+        </div>
+        <div class="caja-resultado texto-izq">
+          <table class="tabla-ejemplo">
+            <caption>Practica de tablas — CyberLab SMR</caption>
+            <colgroup>
+              <col class="col-izq">
+              <col class="col-der">
+            </colgroup>
+            <thead>
+              <tr>
+                <th>Bloque</th>
+                <th>Contenido</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td rowspan="2">HTML</td>
+                <td>Etiquetas basicas, listas e imagenes</td>
+              </tr>
+              <tr>
+                <td>Tablas con colspan y rowspan</td>
+              </tr>
+              <tr>
+                <td colspan="2">Estilos de tabla con border-collapse y :nth-child</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="2">1.er Trimestre SMR</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de pagina compacto alineado a la derecha -->
+  <footer class="pie-pagina">
+    <hr>
+    <p>CyberLab SMR</p>
+    <p>Roberto Orellana Garcia</p>
+    <p>27 de noviembre de 2026</p>
+    <p>Enlace de interes: <a href="https://developer.mozilla.org/es/">MDN Web Docs</a></p>
+    <p>
+      <a href="https://rober-033.github.io/cyberlab-smr/">CyberLab SMR</a> © 2026 by
+      <a href="https://github.com/rober-033">Roberto Orellana García</a> is licensed under
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
+      <img class="icono-cc" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="CC">
+      <img class="icono-cc" src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="BY">
+      <img class="icono-cc" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="NC">
+      <img class="icono-cc" src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="SA">
+    </p>
+  </footer>
+
+</body>
+</html>

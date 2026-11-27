@@ -1,0 +1,34 @@
+/* ================= TABLETS Y PANTALLAS MEDIANAS ================= */
+@media (max-width: 768px) {
+  .encabezado,
+  .contenido,
+  .pie-pagina {
+    width: 92%;
+  }
+
+  .menu-nav a {
+    margin: 4px;
+    padding: 7px 11px;
+  }
+}
+
+/* ================= MOVILES Y PANTALLAS PEQUEÑAS ================= */
+@media (max-width: 480px) {
+  body {
+    background-attachment: scroll;
+  }
+
+  .logo-web {
+    font-size: 24px;
+  }
+
+  .seccion-bloque {
+    padding: 12px;
+  }
+
+  .caja-muestra,
+  .scroll-box,
+  .img-portada {
+    width: 95%;
+  }
+}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<!-- Configuracion inicial -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberLab SMR — Introduccion a CSS</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/media.css">
+</head>
+<!-- Cuerpo con fondo de introduccion a CSS -->
+<body class="fondo-css">
+
+  <!-- Encabezado principal y menu -->
+  <header id="top" class="encabezado">
+    <h1 class="logo-web">CyberLab SMR</h1>
+    <hr>
+    <nav class="menu-nav">
+      <a href="index.html">Portada</a>
+      <a href="indice.html">Indice</a>
+      <a href="teoria.html">Fundamentos HTML</a>
+      <a href="css.html">Introduccion a CSS</a>
+    </nav>
+  </header>
+
+  <!-- Contenido principal de CSS -->
+  <main class="contenido">
+    <h2 class="titulo-pagina">Introduccion a CSS</h2>
+
+    <!-- Formas de añadir CSS, clases, ids y contenedores -->
+    <section id="css-formas" class="seccion-bloque">
+      <h3>Formas de añadir CSS, clases, IDs y contenedores</h3>
+      <p>Las 3 formas de añadir CSS, uso de clases e IDs, comentarios en CSS y contenedores div y span.</p>
+      <div class="par-ejemplo">
+        <div class="caja-codigo">
+          <pre><code>/* 1. En linea: atributo style */
+/* 2. Interna: etiqueta style */
+/* 3. Externa: etiqueta link */
+.clase { }
+#id { }
+&lt;div&gt;&lt;/div&gt;
+&lt;span&gt;&lt;/span&gt;</code></pre>
+        </div>
+        <div class="caja-resultado texto-izq">
+          <span class="span-muestra">Contenedor span</span>
+          <p>Ejemplo de contenedor y organizacion con clases e IDs.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Colores y atributos de texto -->
+    <section id="css-colores-texto" class="seccion-bloque">
+      <h3>Colores y atributos de texto</h3>
+      <p>Propiedades color, background-color, font-family, font-size, font-style, font-weight, text-decoration y text-align.</p>
+      <div class="par-ejemplo">
+        <div class="caja-codigo">
+          <pre><code>/* color */
+/* background-color */
+/* font-family */
+/* font-size */
+/* font-style */
+/* font-weight */
+/* text-decoration */
+/* text-align */</code></pre>
+        </div>
+        <div class="caja-resultado texto-izq">
+          <div class="caja-muestra">
+            <span class="span-muestra">Muestra</span>
+            <p class="texto-muestra">Texto con estilo, color, tamano y decoracion.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tamanos, fondos y espacios -->
+    <section id="css-tamanos-fondos" class="seccion-bloque">
+      <h3>Tamanos, fondos y espacios</h3>
+      <p>Dimensiones, fondos (cover, contain, repeat, position, attachment) y espacios (margin, margin: auto, padding).</p>
+      <div class="par-ejemplo">
+        <div class="caja-codigo">
+          <pre><code>/* width, min-width, max-width */
+/* height, min-height, max-height */
+/* background-image, background-repeat */
+/* background-size: cover / contain */
+/* background-position, background-attachment */
+/* margin, margin: auto, padding */</code></pre>
+        </div>
+        <div class="caja-resultado texto-izq">
+          <div class="fondo-cover-demo">Fondo con background-size: cover</div>
+          <div class="fondo-contain-demo">Fondo con background-size: contain y repeat-x</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bordes, sombras, selectores y pseudoclases -->
+    <section id="css-bordes-selectores" class="seccion-bloque">
+      <h3>Bordes, sombras, selectores y pseudoclases</h3>
+      <p>Decoracion (border, border-color, border-radius, border-style, border-width, box-shadow), selectores y pseudoclases.</p>
+      <div class="par-ejemplo">
+        <div class="caja-codigo">
+          <pre><code>/* border, border-color, border-radius */
+/* border-style, border-width */
+/* box-shadow: px px px px color */
+/* Selectores: agrupados, anidados, * */
+/* :link, :visited, :hover, :active, ::selection */</code></pre>
+        </div>
+        <div class="caja-resultado texto-izq">
+          <div class="bloque-padre">
+            <p class="hijo-selector">Selector anidado por espacio</p>
+            <span class="agrupado-span">Selector agrupado por coma</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cursor, overflow y media queries -->
+    <section id="css-overflow-media" class="seccion-bloque">
+      <h3>Cursor, overflow y media queries</h3>
+      <p>Control del cursor, desbordamiento (overflow, overflow-x, overflow-y) y adaptacion con @media.</p>
+      <div class="par-ejemplo">
+        <div class="caja-codigo">
+          <pre><code>/* cursor */
+/* overflow */
+/* overflow-x */
+/* overflow-y */
+@media (max-width: 768px) {
+}</code></pre>
+        </div>
+        <div class="caja-resultado texto-izq">
+          <div class="scroll-box">
+            <p>Prueba de cursor, overflow, overflow-x y overflow-y dentro de la caja.</p>
+            <p>Linea extra 1 para comprobar el desplazamiento.</p>
+            <p>Linea extra 2 para comprobar el desplazamiento.</p>
+            <p>Linea extra 3 para comprobar el desplazamiento.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de pagina compacto alineado a la derecha -->
+  <footer class="pie-pagina">
+    <hr>
+    <p>CyberLab SMR</p>
+    <p>Roberto Orellana Garcia</p>
+    <p>27 de noviembre de 2026</p>
+    <p>Enlace de interes: <a href="https://developer.mozilla.org/es/">MDN Web Docs</a></p>
+    <p>
+      <a href="https://rober-033.github.io/cyberlab-smr/">CyberLab SMR</a> © 2026 by
+      <a href="https://github.com/rober-033">Roberto Orellana García</a> is licensed under
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
+      <img class="icono-cc" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="CC">
+      <img class="icono-cc" src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="BY">
+      <img class="icono-cc" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="NC">
+      <img class="icono-cc" src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="SA">
+    </p>
+  </footer>
+
+</body>
+</html>
